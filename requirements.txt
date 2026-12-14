@@ -1,0 +1,10 @@
+# Free/free-only stack: all data comes from public HF datasets via range reads.
+datasets>=2.19
+huggingface_hub>=0.23
+pyarrow
+pandas
+numpy
+scipy
+matplotlib==3.11.2  # pinned: figure bytes depend on the renderer (needs Python >= 3.11)
+pytest
+tokenizers>=0.20

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="280" viewBox="0 0 560 280" role="img" aria-label="Sampling more only helps if you can select">
+  <rect width="560" height="280" fill="#FFFFFF"/>
+
+  <!-- Centre the icon in the canvas. -->
+  <g transform="translate(0 20)">
+
+  <!-- Radiating attempts: one origin, several thin lines. -->
+  <g stroke="#333333" stroke-width="3.5" stroke-linecap="round">
+    <line x1="280" y1="120" x2="338" y2="120"/>
+    <line x1="280" y1="120" x2="318.2" y2="158.2"/>
+    <line x1="280" y1="120" x2="280" y2="180"/>
+    <line x1="280" y1="120" x2="241.8" y2="158.2"/>
+    <line x1="280" y1="120" x2="220" y2="120"/>
+    <line x1="280" y1="120" x2="241.8" y2="81.8"/>
+    <line x1="280" y1="120" x2="280" y2="60"/>
+  </g>
+
+  <!-- The selected attempt, extended to a simple check mark. -->
+  <line x1="280" y1="120" x2="323.8" y2="76.2" stroke="#0072B2" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M320 78 L332 90 L354 59" fill="none" stroke="#0072B2" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- The single shared origin. -->
+  <circle cx="280" cy="120" r="3.4" fill="#333333"/>
+
+  </g>
+</svg>

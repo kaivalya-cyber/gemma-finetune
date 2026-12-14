@@ -1,0 +1,19 @@
+{
+  "fig1_design.pdf": "c896ca58e4f30911c545db40b7578fed7c080c5c92d126d308bed61cb3ceb8cc",
+  "fig1_design.png": "46abdafe3e71fef95f1880b3f55a199433e2549827cfd0806d37cb0effe7e070",
+  "fig2_selection_gap.pdf": "6fea58d64feef5eec9c3672a7f48be2d04b4bdbc7f2cad0356a311cd0e81e2c8",
+  "fig2_selection_gap.png": "6b94236f046f71f13d3f1cd4f243e91142f731b6a61c5a849832d414f21f3af1",
+  "fig3_fixed_budget.pdf": "048bb3a4c32e16a6e1cb233f3d31bac46ee455fc14a900404edbf08826c463fd",
+  "fig3_fixed_budget.png": "ecf4cbb2e6543b2924aca7ab950db1871d96cc0b942e3739a307f98bdcb5abf4",
+  "fig4_icc.pdf": "8f9a45594c2fcc9c5496f7647f6d1139e405de8678bc7bde7e36c5c19b58a847",
+  "fig4_icc.png": "52de36c55c7bd8f885dc1a1b091d5ad22be6de3dfaedb6607270fb670b72afef",
+  "fig5_auroc.pdf": "8c048a1c675b926c5dd0c97e6079bde3bef1c8ed25b50590e9d46f26b9bfb2c6",
+  "fig5_auroc.png": "a1ab750c528a1660c308fcea5eeadecad497ec4276e7ee12267be1fc9c0ac2b5",
+  "fig6_certification.pdf": "a691f9cdc55f06198a2d0e435306d401021c67a1b771b4efc3361dc73ae7a1bd",
+  "fig6_certification.png": "463f4a74a1756546aa267e42155af550fe283994571710c5846e53dced9d4ddb",
+  "source:b2_within_issue_auroc.json": "8c7152a7050d66dc4388581af66b8fbb569cdda98b4f2945b4cda09edf52cf3b",
+  "source:b3_crossfit_certification.json": "0d348ec924081bd3f34102cde2e3e589d4583f7efb1a4635d7308f5cd60f6cf4",
+  "source:config_metadata.json": "0dc0d08c4c344123470998e2b719ae3d07140fcd7184864d17ce94a6504a5b28",
+  "source:descriptive_tables.json": "c8558c2e29913e219ab9b1d3f4f2749d3454b9d10e65f0ddda0c7059fc5b5213",
+  "source:judge_analysis.json": "08a707a20c06a086359edb48c96970fcecd5053f74c3f7652851af5723009dae"
+}
